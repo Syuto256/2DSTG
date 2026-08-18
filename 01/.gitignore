@@ -1,0 +1,6 @@
+.vs/
+.vsbuild/
+x64/
+Debug/
+Release/
+/Log.txt

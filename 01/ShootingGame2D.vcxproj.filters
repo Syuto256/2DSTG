@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source\DxGame">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D02}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;cpp;cxx;cc</Extensions>
+    </Filter>
+    <Filter Include="Source\Shooting">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D03}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;cpp;cxx;cc</Extensions>
+    </Filter>
+    <Filter Include="Source\Shooting\Tuning">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D08}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx</Extensions>
+    </Filter>
+    <Filter Include="Source\Config">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D09}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx</Extensions>
+    </Filter>
+    <Filter Include="Assets">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D04}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Assets\Images">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D05}</UniqueIdentifier>
+      <Extensions>png;bmp;jpg;jpeg</Extensions>
+    </Filter>
+    <Filter Include="Assets\Sounds">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D06}</UniqueIdentifier>
+      <Extensions>wav;mp3;ogg</Extensions>
+    </Filter>
+    <Filter Include="Settings">
+      <UniqueIdentifier>{9D2DAF5E-22F0-4D85-8E70-0A6F0C8D8D07}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Source\main.cpp">
+      <Filter>Source</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\DxGame\Input.cpp">
+      <Filter>Source\DxGame</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Shooting\Game.cpp">
+      <Filter>Source\Shooting</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Shooting\ImageManager.cpp">
+      <Filter>Source\Shooting</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Shooting\Player.cpp">
+      <Filter>Source\Shooting</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Source\Config\ApplicationConfig.h">
+      <Filter>Source\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\DxGame\Input.h">
+      <Filter>Source\DxGame</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\DxGame\Rect.h">
+      <Filter>Source\DxGame</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\DxGame\Vector2.h">
+      <Filter>Source\DxGame</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Shooting\Game.h">
+      <Filter>Source\Shooting</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Shooting\ImageManager.h">
+      <Filter>Source\Shooting</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Shooting\Player.h">
+      <Filter>Source\Shooting</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Shooting\Tuning\GameTuning.h">
+      <Filter>Source\Shooting\Tuning</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DxLib.props">
+      <Filter>Settings</Filter>
+    </None>
+    <None Include="README.md">
+      <Filter>Settings</Filter>
+    </None>
+    <None Include="Assets\Images\Background.png">
+      <Filter>Assets\Images</Filter>
+    </None>
+    <None Include="Assets\Images\Bullet.png">
+      <Filter>Assets\Images</Filter>
+    </None>
+    <None Include="Assets\Images\Enemy.png">
+      <Filter>Assets\Images</Filter>
+    </None>
+    <None Include="Assets\Images\EnemyShot.png">
+      <Filter>Assets\Images</Filter>
+    </None>
+    <None Include="Assets\Images\Player.png">
+      <Filter>Assets\Images</Filter>
+    </None>
+    <None Include="Assets\Images\README.md">
+      <Filter>Assets\Images</Filter>
+    </None>
+    <None Include="Assets\Sounds\Clear.wav">
+      <Filter>Assets\Sounds</Filter>
+    </None>
+    <None Include="Assets\Sounds\Damage.wav">
+      <Filter>Assets\Sounds</Filter>
+    </None>
+    <None Include="Assets\Sounds\GameOver.wav">
+      <Filter>Assets\Sounds</Filter>
+    </None>
+    <None Include="Assets\Sounds\Hit.wav">
+      <Filter>Assets\Sounds</Filter>
+    </None>
+    <None Include="Assets\Sounds\PlayingBgm.wav">
+      <Filter>Assets\Sounds</Filter>
+    </None>
+    <None Include="Assets\Sounds\README.md">
+      <Filter>Assets\Sounds</Filter>
+    </None>
+    <None Include="Assets\Sounds\Shot.wav">
+      <Filter>Assets\Sounds</Filter>
+    </None>
+    <None Include="Assets\Sounds\TitleBgm.wav">
+      <Filter>Assets\Sounds</Filter>
+    </None>
+  </ItemGroup>
+</Project>

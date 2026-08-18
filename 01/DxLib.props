@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <DXLIB_VC_DIR Condition="'$(DXLIB_VC_DIR)' == '' and '$(DXLIB_ROOT)' != ''">$(DXLIB_ROOT)\プロジェクトに追加すべきファイル_VC用</DXLIB_VC_DIR>
+    <DXLIB_LIB_NAME Condition="'$(DXLIB_LIB_NAME)' == '' and '$(Configuration)' == 'Debug'">DxLibW_vs2015_x64_MTd.lib</DXLIB_LIB_NAME>
+    <DXLIB_LIB_NAME Condition="'$(DXLIB_LIB_NAME)' == '' and '$(Configuration)' == 'Release'">DxLibW_vs2015_x64_MT.lib</DXLIB_LIB_NAME>
+  </PropertyGroup>
+</Project>

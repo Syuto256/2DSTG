@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DxLibTest.vcxproj" Id="d9c4946d-c00e-4797-a2f8-378f20831de0" />
+</Solution>
