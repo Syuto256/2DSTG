@@ -1,0 +1,16 @@
+# Visual Studio のキャッシュ・一時ファイル
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.ipch
+*.pch
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.aps
+*.tlog
